@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive calculator built with HTML, CSS and JavaScript.">
+  <title>Calc — Simple Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Calc home"><span class="brand-icon">c</span> calc<span>.</span></a>
+      <p>EVERYDAY MATH, MADE SIMPLE</p>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow"><span></span> A LITTLE TOOL FOR BIG IDEAS</p>
+      <h1>Numbers made<br><em>beautifully simple.</em></h1>
+      <p class="intro-copy">A clean, easy-to-use calculator for the little calculations that keep your day moving.</p>
+    </section>
+
+    <section class="calculator-wrap" aria-label="Calculator">
+      <div class="calculator">
+        <div class="calculator-top">
+          <span class="calculator-label">STANDARD</span>
+          <span class="live-dot">● READY</span>
+        </div>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="previous-operand" id="previous-operand"></div>
+          <div class="current-operand" id="current-operand">0</div>
+        </div>
+
+        <div class="keypad" id="keypad">
+          <button class="key utility" data-action="clear">AC</button>
+          <button class="key utility" data-action="delete" aria-label="Delete last digit">DEL</button>
+          <button class="key utility" data-action="percent">%</button>
+          <button class="key operator" data-operator="÷">÷</button>
+
+          <button class="key" data-number="7">7</button>
+          <button class="key" data-number="8">8</button>
+          <button class="key" data-number="9">9</button>
+          <button class="key operator" data-operator="×">×</button>
+
+          <button class="key" data-number="4">4</button>
+          <button class="key" data-number="5">5</button>
+          <button class="key" data-number="6">6</button>
+          <button class="key operator" data-operator="−">−</button>
+
+          <button class="key" data-number="1">1</button>
+          <button class="key" data-number="2">2</button>
+          <button class="key" data-number="3">3</button>
+          <button class="key operator" data-operator="+">+</button>
+
+          <button class="key utility" data-action="sign">+/−</button>
+          <button class="key" data-number="0">0</button>
+          <button class="key" data-action="decimal">.</button>
+          <button class="key equals" data-action="equals">=</button>
+        </div>
+        <div class="calculator-foot"><span>⌨ KEYBOARD ENABLED</span><span>MADE TO KEEP IT CLEAR</span></div>
+      </div>
+
+      <aside class="tips">
+        <div class="tip-number">01 / HOW TO USE</div>
+        <h2>Simple by<br>design.</h2>
+        <p>Tap the keys or use your keyboard. Your calculation appears as you go.</p>
+        <div class="tip-line"></div>
+        <div class="tip-row"><span class="tip-key">+</span><span>Addition</span></div>
+        <div class="tip-row"><span class="tip-key">−</span><span>Subtraction</span></div>
+        <div class="tip-row"><span class="tip-key">×</span><span>Multiplication</span></div>
+        <div class="tip-row"><span class="tip-key">÷</span><span>Division</span></div>
+        <div class="tip-row"><span class="tip-key">%</span><span>Percentage</span></div>
+        <p class="keyboard-note">TIP: PRESS ENTER TO GET YOUR RESULT.</p>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <span>CALC © 2026</span>
+      <span>BUILT WITH HTML · CSS · JAVASCRIPT</span>
+      <a href="#">BACK TO TOP ↑</a>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
